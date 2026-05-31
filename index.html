@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTC Smart Money Machine V2.2</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header>
+        <div>
+          <p class="eyebrow">BTC Smart Money Machine V2.2</p>
+          <h1>Institutional BTC Control Board</h1>
+          <p class="sub">Static no-build deployment. Server-side BTC scanner: M1 / M5 / M15 / M30 / H1 / H4 agreement, sweeps, BOS/CHoCH, balanced demand/supply zones, targets and historical zone tracking.</p>
+        </div>
+        <div class="headerActions">
+          <div class="livePill">⚙ server scheduled</div>
+          <button id="forceScan">↻ Force server scan</button>
+        </div>
+      </header>
+      <div id="error" class="error hidden"></div>
+      <main id="content">
+        <section class="card"><h2>Loading machine data...</h2><p class="muted">Connecting to Supabase and the Netlify server functions.</p></section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
